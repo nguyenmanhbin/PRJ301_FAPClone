@@ -1,0 +1,25 @@
+# Thư mục và file được tạo tự động bởi NetBeans IDE
+/nbproject/private/
+/build/
+/dist/
+/nbbuild/
+/nbdist/
+/store/
+
+# File biên dịch Java
+*.class
+
+# Thư mục chứa các file Web tạm thời (có thể có trong một số dự án web)
+/web/WEB-INF/lib/
+/web/WEB-INF/classes/
+
+# File log và cache
+*.log
+*.jar
+*.war
+/tmp/
+
+# Cấu hình IDE cá nhân (người dùng khác không cần)
+.DS_Store
+.vscode/
+.idea/
